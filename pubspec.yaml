@@ -1,0 +1,49 @@
+name: family_location_tracker
+description: Private family location-sharing app for 7 members powered by Nearo, Supabase, Riverpod, and Mappls GL.
+publish_to: 'none'
+version: 1.9.5+15
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management & Routing
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.0
+
+  # Supabase Backend (Auth, Postgres, Realtime, Functions)
+  supabase_flutter: ^2.5.6
+
+  # UI & Styling
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+
+  # HTTP utilities
+  http: ^1.2.0
+
+  # Hardware, GPS, Mappls SDK & Background
+  geolocator: ^12.0.0
+  flutter_foreground_task: ^8.10.0
+  mappls_gl: ^2.0.7
+  battery_plus: ^6.0.1
+  connectivity_plus: ^6.0.3
+  permission_handler: ^11.3.1
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  url_launcher: ^6.3.0
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/nearo_logo.png
+

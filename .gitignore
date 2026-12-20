@@ -1,0 +1,41 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Secrets & Environment Variables
+.env
+*.env
+!.env.example
+*.key
+*.keystore
+*.jks
+*.a.conf
+*.a.olf
+mappls-conf.txt
+key.properties
+local.properties
+
+# Android
+android/key.properties
+android/local.properties
+android/.gradle
+android/captures/
+android/gradlew
+android/gradlew.bat
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+

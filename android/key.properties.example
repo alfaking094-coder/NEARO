@@ -1,0 +1,7 @@
+# Keystore Signing Configuration for Release APK
+# Copy this file to android/key.properties and replace with your real keystore details
+storePassword=YourKeystorePasswordHere
+keyPassword=YourKeyPasswordHere
+keyAlias=upload
+storeFile=../upload-keystore.jks
+
